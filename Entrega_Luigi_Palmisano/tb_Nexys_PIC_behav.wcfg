@@ -1,0 +1,1159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_Nexys_PIC_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="pic_pkg" />
+            <top_module name="rs232_test" />
+            <top_module name="tb_Nexys_PIC" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="376.537535 us"></ZoomStartTime>
+      <ZoomEndTime time="385.779101 us"></ZoomEndTime>
+      <Cursor1Time time="385.720000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="237"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="29" />
+   <wave_markers>
+      <marker time="116412079" label="" />
+      <marker time="372012047" label="" />
+   </wave_markers>
+   <wvobject fp_name="group11193" type="group">
+      <obj_property name="label">PROTOCOL_RX</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/clk_20MHz/clk_out1" type="logic">
+         <obj_property name="ElementShortName">clk_out1</obj_property>
+         <obj_property name="ObjectShortName">clk_out1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/empty" type="logic">
+         <obj_property name="ElementShortName">empty</obj_property>
+         <obj_property name="ObjectShortName">empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/dout" type="array">
+         <obj_property name="ElementShortName">dout[7:0]</obj_property>
+         <obj_property name="ObjectShortName">dout[7:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Store_out" type="logic">
+         <obj_property name="ElementShortName">Store_out</obj_property>
+         <obj_property name="ObjectShortName">Store_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/DMA_RQ" type="logic">
+         <obj_property name="ElementShortName">DMA_RQ</obj_property>
+         <obj_property name="ObjectShortName">DMA_RQ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/DMA_ACK" type="logic">
+         <obj_property name="ElementShortName">DMA_ACK</obj_property>
+         <obj_property name="ObjectShortName">DMA_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INT" type="logic">
+         <obj_property name="ElementShortName">INT</obj_property>
+         <obj_property name="ObjectShortName">INT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INT_ACK" type="logic">
+         <obj_property name="ElementShortName">INT_ACK</obj_property>
+         <obj_property name="ObjectShortName">INT_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Save" type="logic">
+         <obj_property name="ElementShortName">Save</obj_property>
+         <obj_property name="ObjectShortName">Save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RETI" type="logic">
+         <obj_property name="ElementShortName">RETI</obj_property>
+         <obj_property name="ObjectShortName">RETI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RAM_PHY/SpecificRAM/RAM_content" type="array">
+         <obj_property name="ElementShortName">RAM_content[0:63][7:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_content[0:63][7:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Write_en" type="logic">
+         <obj_property name="ElementShortName">Write_en</obj_property>
+         <obj_property name="ObjectShortName">Write_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg" type="array">
+         <obj_property name="ElementShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg" type="array">
+         <obj_property name="ElementShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="Radix">OCTALRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/CurrentState" type="other">
+         <obj_property name="ElementShortName">CurrentState</obj_property>
+         <obj_property name="ObjectShortName">CurrentState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/current_state" type="other">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11194">
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11195">
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11196">
+   </wvobject>
+   <wvobject fp_name="group11291" type="group">
+      <obj_property name="label">PROTOCOL_TX</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/clk_20MHz/clk_out1" type="logic">
+         <obj_property name="ElementShortName">clk_out1</obj_property>
+         <obj_property name="ObjectShortName">clk_out1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Send_comm" type="logic">
+         <obj_property name="ElementShortName">Send_comm</obj_property>
+         <obj_property name="ObjectShortName">Send_comm</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Transmitter/EOT" type="logic">
+         <obj_property name="ElementShortName">EOT</obj_property>
+         <obj_property name="ObjectShortName">EOT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Valid_D" type="logic">
+         <obj_property name="ElementShortName">Valid_D</obj_property>
+         <obj_property name="ObjectShortName">Valid_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/ACK_out" type="logic">
+         <obj_property name="ElementShortName">ACK_out</obj_property>
+         <obj_property name="ObjectShortName">ACK_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Transmitter/Start" type="logic">
+         <obj_property name="ElementShortName">Start</obj_property>
+         <obj_property name="ObjectShortName">Start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Transmitter/Data" type="array">
+         <obj_property name="ElementShortName">Data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Data[7:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Databus" type="array">
+         <obj_property name="ElementShortName">Databus[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Databus[7:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/READY" type="logic">
+         <obj_property name="ElementShortName">READY</obj_property>
+         <obj_property name="ObjectShortName">READY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/OE" type="logic">
+         <obj_property name="ElementShortName">OE</obj_property>
+         <obj_property name="ObjectShortName">OE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RAM_PHY/SpecificRAM/RAM_content" type="array">
+         <obj_property name="ElementShortName">RAM_content[0:63][7:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_content[0:63][7:0]</obj_property>
+         <obj_property name="Radix">ASCIIRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Write_en" type="logic">
+         <obj_property name="ElementShortName">Write_en</obj_property>
+         <obj_property name="ObjectShortName">Write_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg" type="array">
+         <obj_property name="ElementShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg" type="array">
+         <obj_property name="ElementShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="Radix">OCTALRADIX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/CurrentState" type="other">
+         <obj_property name="ElementShortName">CurrentState</obj_property>
+         <obj_property name="ObjectShortName">CurrentState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/current_state" type="other">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11194">
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11195">
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11196">
+   </wvobject>
+   <wvobject fp_name="group11370" type="group">
+      <obj_property name="label">tb_Nexys_PIC</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/JA_sig" type="array">
+         <obj_property name="ElementShortName">JA_sig[2:1]</obj_property>
+         <obj_property name="ObjectShortName">JA_sig[2:1]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UART_TXD_IN_sig" type="logic">
+         <obj_property name="ElementShortName">UART_TXD_IN_sig</obj_property>
+         <obj_property name="ObjectShortName">UART_TXD_IN_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UART_RXD_OUT_sig" type="logic">
+         <obj_property name="ElementShortName">UART_RXD_OUT_sig</obj_property>
+         <obj_property name="ObjectShortName">UART_RXD_OUT_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CA_sig" type="logic">
+         <obj_property name="ElementShortName">CA_sig</obj_property>
+         <obj_property name="ObjectShortName">CA_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CB_sig" type="logic">
+         <obj_property name="ElementShortName">CB_sig</obj_property>
+         <obj_property name="ObjectShortName">CB_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CC_sig" type="logic">
+         <obj_property name="ElementShortName">CC_sig</obj_property>
+         <obj_property name="ObjectShortName">CC_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CD_sig" type="logic">
+         <obj_property name="ElementShortName">CD_sig</obj_property>
+         <obj_property name="ObjectShortName">CD_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CE_sig" type="logic">
+         <obj_property name="ElementShortName">CE_sig</obj_property>
+         <obj_property name="ObjectShortName">CE_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CF_sig" type="logic">
+         <obj_property name="ElementShortName">CF_sig</obj_property>
+         <obj_property name="ObjectShortName">CF_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/CG_sig" type="logic">
+         <obj_property name="ElementShortName">CG_sig</obj_property>
+         <obj_property name="ObjectShortName">CG_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/DP_sig" type="logic">
+         <obj_property name="ElementShortName">DP_sig</obj_property>
+         <obj_property name="ObjectShortName">DP_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/AN_sig" type="array">
+         <obj_property name="ElementShortName">AN_sig[7:0]</obj_property>
+         <obj_property name="ObjectShortName">AN_sig[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/SW_sig" type="array">
+         <obj_property name="ElementShortName">SW_sig[12:0]</obj_property>
+         <obj_property name="ObjectShortName">SW_sig[12:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/LED_sig" type="array">
+         <obj_property name="ElementShortName">LED_sig[15:0]</obj_property>
+         <obj_property name="ObjectShortName">LED_sig[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led0_r1_sig" type="logic">
+         <obj_property name="ElementShortName">led0_r1_sig</obj_property>
+         <obj_property name="ObjectShortName">led0_r1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led0_g1_sig" type="logic">
+         <obj_property name="ElementShortName">led0_g1_sig</obj_property>
+         <obj_property name="ObjectShortName">led0_g1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led0_b1_sig" type="logic">
+         <obj_property name="ElementShortName">led0_b1_sig</obj_property>
+         <obj_property name="ObjectShortName">led0_b1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led1_r1_sig" type="logic">
+         <obj_property name="ElementShortName">led1_r1_sig</obj_property>
+         <obj_property name="ObjectShortName">led1_r1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led1_g1_sig" type="logic">
+         <obj_property name="ElementShortName">led1_g1_sig</obj_property>
+         <obj_property name="ObjectShortName">led1_g1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/led1_b1_sig" type="logic">
+         <obj_property name="ElementShortName">led1_b1_sig</obj_property>
+         <obj_property name="ObjectShortName">led1_b1_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/TMP_SDA_sig" type="logic">
+         <obj_property name="ElementShortName">TMP_SDA_sig</obj_property>
+         <obj_property name="ObjectShortName">TMP_SDA_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/TMP_SCL_sig" type="logic">
+         <obj_property name="ElementShortName">TMP_SCL_sig</obj_property>
+         <obj_property name="ObjectShortName">TMP_SCL_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/sel_display" type="array">
+         <obj_property name="ElementShortName">sel_display[1:0]</obj_property>
+         <obj_property name="ObjectShortName">sel_display[1:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11371">
+   </wvobject>
+   <wvobject fp_name="group11494" type="group">
+      <obj_property name="label">I2C</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/clk_400kHz" type="logic">
+         <obj_property name="ElementShortName">clk_400kHz</obj_property>
+         <obj_property name="ObjectShortName">clk_400kHz</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SDA" type="logic">
+         <obj_property name="ElementShortName">SDA</obj_property>
+         <obj_property name="ObjectShortName">SDA</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Data_sensor_H" type="array">
+         <obj_property name="ElementShortName">Data_sensor_H[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_sensor_H[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Data_sensor_L" type="array">
+         <obj_property name="ElementShortName">Data_sensor_L[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_sensor_L[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Data_sensor_FH" type="array">
+         <obj_property name="ElementShortName">Data_sensor_FH[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_sensor_FH[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Data_sensor_FL" type="array">
+         <obj_property name="ElementShortName">Data_sensor_FL[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_sensor_FL[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SCL" type="logic">
+         <obj_property name="ElementShortName">SCL</obj_property>
+         <obj_property name="ObjectShortName">SCL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/tMSB" type="array">
+         <obj_property name="ElementShortName">tMSB[7:0]</obj_property>
+         <obj_property name="ObjectShortName">tMSB[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/tMSB_reg" type="array">
+         <obj_property name="ElementShortName">tMSB_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">tMSB_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/tLSB" type="array">
+         <obj_property name="ElementShortName">tLSB[7:0]</obj_property>
+         <obj_property name="ObjectShortName">tLSB[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/tLSB_reg" type="array">
+         <obj_property name="ElementShortName">tLSB_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">tLSB_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/temp_data_reg" type="array">
+         <obj_property name="ElementShortName">temp_data_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">temp_data_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/temp_data" type="array">
+         <obj_property name="ElementShortName">temp_data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">temp_data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SCL_counter" type="array">
+         <obj_property name="ElementShortName">SCL_counter[1:0]</obj_property>
+         <obj_property name="ObjectShortName">SCL_counter[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SDA_counter" type="array">
+         <obj_property name="ElementShortName">SDA_counter[2:0]</obj_property>
+         <obj_property name="ObjectShortName">SDA_counter[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/Data_count" type="array">
+         <obj_property name="ElementShortName">Data_count[4:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_count[4:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SCL_sig" type="logic">
+         <obj_property name="ElementShortName">SCL_sig</obj_property>
+         <obj_property name="ObjectShortName">SCL_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SDA_sig" type="logic">
+         <obj_property name="ElementShortName">SDA_sig</obj_property>
+         <obj_property name="ObjectShortName">SDA_sig</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/enable_SCL" type="logic">
+         <obj_property name="ElementShortName">enable_SCL</obj_property>
+         <obj_property name="ObjectShortName">enable_SCL</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/enable_SDA" type="logic">
+         <obj_property name="ElementShortName">enable_SDA</obj_property>
+         <obj_property name="ObjectShortName">enable_SDA</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/SDA_ctrl" type="logic">
+         <obj_property name="ElementShortName">SDA_ctrl</obj_property>
+         <obj_property name="ObjectShortName">SDA_ctrl</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/CurrentState" type="other">
+         <obj_property name="ElementShortName">CurrentState</obj_property>
+         <obj_property name="ObjectShortName">CurrentState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/NextState" type="other">
+         <obj_property name="ElementShortName">NextState</obj_property>
+         <obj_property name="ObjectShortName">NextState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/ADT7420_Address" type="array">
+         <obj_property name="ElementShortName">ADT7420_Address[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ADT7420_Address[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/R_bit" type="logic">
+         <obj_property name="ElementShortName">R_bit</obj_property>
+         <obj_property name="ObjectShortName">R_bit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/ACK1" type="logic">
+         <obj_property name="ElementShortName">ACK1</obj_property>
+         <obj_property name="ObjectShortName">ACK1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/I2C/NACK" type="logic">
+         <obj_property name="ElementShortName">NACK</obj_property>
+         <obj_property name="ObjectShortName">NACK</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11371">
+   </wvobject>
+   <wvobject fp_name="group11636" type="group">
+      <obj_property name="label">ALU</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/u_instruction" type="other">
+         <obj_property name="ElementShortName">u_instruction</obj_property>
+         <obj_property name="ObjectShortName">u_instruction</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Databus" type="array">
+         <obj_property name="ElementShortName">Databus[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Databus[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Save" type="logic">
+         <obj_property name="ElementShortName">Save</obj_property>
+         <obj_property name="ObjectShortName">Save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/RETI" type="logic">
+         <obj_property name="ElementShortName">RETI</obj_property>
+         <obj_property name="ObjectShortName">RETI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Index_Reg" type="array">
+         <obj_property name="ElementShortName">Index_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Index_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ" type="logic">
+         <obj_property name="ElementShortName">FlagZ</obj_property>
+         <obj_property name="ObjectShortName">FlagZ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagE" type="logic">
+         <obj_property name="ElementShortName">FlagE</obj_property>
+         <obj_property name="ObjectShortName">FlagE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ_Reg" type="logic">
+         <obj_property name="ElementShortName">FlagZ_Reg</obj_property>
+         <obj_property name="ObjectShortName">FlagZ_Reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ_Reg1" type="logic">
+         <obj_property name="ElementShortName">FlagZ_Reg1</obj_property>
+         <obj_property name="ObjectShortName">FlagZ_Reg1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ_save" type="logic">
+         <obj_property name="ElementShortName">FlagZ_save</obj_property>
+         <obj_property name="ObjectShortName">FlagZ_save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagE_Reg" type="logic">
+         <obj_property name="ElementShortName">FlagE_Reg</obj_property>
+         <obj_property name="ObjectShortName">FlagE_Reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagE_Reg1" type="logic">
+         <obj_property name="ElementShortName">FlagE_Reg1</obj_property>
+         <obj_property name="ObjectShortName">FlagE_Reg1</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagE_save" type="logic">
+         <obj_property name="ElementShortName">FlagE_save</obj_property>
+         <obj_property name="ObjectShortName">FlagE_save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/A" type="array">
+         <obj_property name="ElementShortName">A[7:0]</obj_property>
+         <obj_property name="ObjectShortName">A[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/B" type="array">
+         <obj_property name="ElementShortName">B[7:0]</obj_property>
+         <obj_property name="ObjectShortName">B[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/IndexRG_Reg" type="array">
+         <obj_property name="ElementShortName">IndexRG_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IndexRG_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/IndexRG_Reg1" type="array">
+         <obj_property name="ElementShortName">IndexRG_Reg1[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IndexRG_Reg1[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/A_Reg" type="array">
+         <obj_property name="ElementShortName">A_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">A_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/B_Reg" type="array">
+         <obj_property name="ElementShortName">B_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">B_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/A_save" type="array">
+         <obj_property name="ElementShortName">A_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">A_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/B_save" type="array">
+         <obj_property name="ElementShortName">B_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">B_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/IndexRG_Reg_save" type="array">
+         <obj_property name="ElementShortName">IndexRG_Reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IndexRG_Reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/ACC" type="array">
+         <obj_property name="ElementShortName">ACC[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ACC[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/ACC_Reg" type="array">
+         <obj_property name="ElementShortName">ACC_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ACC_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/ACC_save" type="array">
+         <obj_property name="ElementShortName">ACC_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ACC_save[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11637">
+   </wvobject>
+   <wvobject fp_name="group11703" type="group">
+      <obj_property name="label">DMA</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/RCVD_Data" type="array">
+         <obj_property name="ElementShortName">RCVD_Data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">RCVD_Data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/RX_Full" type="logic">
+         <obj_property name="ElementShortName">RX_Full</obj_property>
+         <obj_property name="ObjectShortName">RX_Full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/RX_Empty" type="logic">
+         <obj_property name="ElementShortName">RX_Empty</obj_property>
+         <obj_property name="ObjectShortName">RX_Empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/ACK_out" type="logic">
+         <obj_property name="ElementShortName">ACK_out</obj_property>
+         <obj_property name="ObjectShortName">ACK_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/TX_RDY" type="logic">
+         <obj_property name="ElementShortName">TX_RDY</obj_property>
+         <obj_property name="ObjectShortName">TX_RDY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/DMA_ACK" type="logic">
+         <obj_property name="ElementShortName">DMA_ACK</obj_property>
+         <obj_property name="ObjectShortName">DMA_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Send_comm" type="logic">
+         <obj_property name="ElementShortName">Send_comm</obj_property>
+         <obj_property name="ObjectShortName">Send_comm</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/INT_ACK" type="logic">
+         <obj_property name="ElementShortName">INT_ACK</obj_property>
+         <obj_property name="ObjectShortName">INT_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Data_Read" type="logic">
+         <obj_property name="ElementShortName">Data_Read</obj_property>
+         <obj_property name="ObjectShortName">Data_Read</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Valid_D" type="logic">
+         <obj_property name="ElementShortName">Valid_D</obj_property>
+         <obj_property name="ObjectShortName">Valid_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/TX_Data" type="array">
+         <obj_property name="ElementShortName">TX_Data[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TX_Data[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Address" type="array">
+         <obj_property name="ElementShortName">Address[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Address[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Databus" type="array">
+         <obj_property name="ElementShortName">Databus[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Databus[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Write_en" type="logic">
+         <obj_property name="ElementShortName">Write_en</obj_property>
+         <obj_property name="ObjectShortName">Write_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/OE" type="logic">
+         <obj_property name="ElementShortName">OE</obj_property>
+         <obj_property name="ObjectShortName">OE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/DMA_RQ" type="logic">
+         <obj_property name="ElementShortName">DMA_RQ</obj_property>
+         <obj_property name="ObjectShortName">DMA_RQ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/INT" type="logic">
+         <obj_property name="ElementShortName">INT</obj_property>
+         <obj_property name="ObjectShortName">INT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/READY" type="logic">
+         <obj_property name="ElementShortName">READY</obj_property>
+         <obj_property name="ObjectShortName">READY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/Byte_count" type="array">
+         <obj_property name="ElementShortName">Byte_count[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Byte_count[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/rstByte_count" type="logic">
+         <obj_property name="ElementShortName">rstByte_count</obj_property>
+         <obj_property name="ObjectShortName">rstByte_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/plus_byte" type="logic">
+         <obj_property name="ElementShortName">plus_byte</obj_property>
+         <obj_property name="ObjectShortName">plus_byte</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/CurrentState" type="other">
+         <obj_property name="ElementShortName">CurrentState</obj_property>
+         <obj_property name="ObjectShortName">CurrentState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/DMA_PHY/NextState" type="other">
+         <obj_property name="ElementShortName">NextState</obj_property>
+         <obj_property name="ObjectShortName">NextState</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11704">
+   </wvobject>
+   <wvobject fp_name="group11857" type="group">
+      <obj_property name="label">CPU</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/ROM_Data" type="array">
+         <obj_property name="ElementShortName">ROM_Data[11:0]</obj_property>
+         <obj_property name="ObjectShortName">ROM_Data[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/ROM_Addr" type="array">
+         <obj_property name="ElementShortName">ROM_Addr[11:0]</obj_property>
+         <obj_property name="ObjectShortName">ROM_Addr[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RAM_Addr" type="array">
+         <obj_property name="ElementShortName">RAM_Addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">RAM_Addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RAM_Write" type="logic">
+         <obj_property name="ElementShortName">RAM_Write</obj_property>
+         <obj_property name="ObjectShortName">RAM_Write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RAM_OE" type="logic">
+         <obj_property name="ElementShortName">RAM_OE</obj_property>
+         <obj_property name="ObjectShortName">RAM_OE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Databus" type="array">
+         <obj_property name="ElementShortName">Databus[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Databus[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/DMA_RQ" type="logic">
+         <obj_property name="ElementShortName">DMA_RQ</obj_property>
+         <obj_property name="ObjectShortName">DMA_RQ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/DMA_ACK" type="logic">
+         <obj_property name="ElementShortName">DMA_ACK</obj_property>
+         <obj_property name="ObjectShortName">DMA_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/SEND_comm" type="logic">
+         <obj_property name="ElementShortName">SEND_comm</obj_property>
+         <obj_property name="ObjectShortName">SEND_comm</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/DMA_READY" type="logic">
+         <obj_property name="ElementShortName">DMA_READY</obj_property>
+         <obj_property name="ObjectShortName">DMA_READY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Alu_op" type="other">
+         <obj_property name="ElementShortName">Alu_op</obj_property>
+         <obj_property name="ObjectShortName">Alu_op</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Index_Reg" type="array">
+         <obj_property name="ElementShortName">Index_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Index_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INT" type="logic">
+         <obj_property name="ElementShortName">INT</obj_property>
+         <obj_property name="ObjectShortName">INT</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INT_ACK" type="logic">
+         <obj_property name="ElementShortName">INT_ACK</obj_property>
+         <obj_property name="ObjectShortName">INT_ACK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Save" type="logic">
+         <obj_property name="ElementShortName">Save</obj_property>
+         <obj_property name="ObjectShortName">Save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RETI" type="logic">
+         <obj_property name="ElementShortName">RETI</obj_property>
+         <obj_property name="ObjectShortName">RETI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/FlagZ" type="logic">
+         <obj_property name="ElementShortName">FlagZ</obj_property>
+         <obj_property name="ObjectShortName">FlagZ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/FlagE" type="logic">
+         <obj_property name="ElementShortName">FlagE</obj_property>
+         <obj_property name="ObjectShortName">FlagE</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/current_state" type="other">
+         <obj_property name="ElementShortName">current_state</obj_property>
+         <obj_property name="ObjectShortName">current_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/next_state" type="other">
+         <obj_property name="ElementShortName">next_state</obj_property>
+         <obj_property name="ObjectShortName">next_state</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg" type="array">
+         <obj_property name="ElementShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg" type="array">
+         <obj_property name="ElementShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/TMP_reg" type="array">
+         <obj_property name="ElementShortName">TMP_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TMP_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg_tmp" type="array">
+         <obj_property name="ElementShortName">PC_reg_tmp[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg_tmp[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg_tmp" type="array">
+         <obj_property name="ElementShortName">INS_reg_tmp[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg_tmp[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/TMP_reg_tmp" type="array">
+         <obj_property name="ElementShortName">TMP_reg_tmp[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TMP_reg_tmp[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg_save" type="array">
+         <obj_property name="ElementShortName">PC_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg_save" type="array">
+         <obj_property name="ElementShortName">INS_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/TMP_reg_save" type="array">
+         <obj_property name="ElementShortName">TMP_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TMP_reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RETI_sig" type="logic">
+         <obj_property name="ElementShortName">RETI_sig</obj_property>
+         <obj_property name="ObjectShortName">RETI_sig</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11858">
+   </wvobject>
+   <wvobject fp_name="group11913" type="group">
+      <obj_property name="label">RS232</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Data_in" type="array">
+         <obj_property name="ElementShortName">Data_in[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_in[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Valid_D" type="logic">
+         <obj_property name="ElementShortName">Valid_D</obj_property>
+         <obj_property name="ObjectShortName">Valid_D</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Ack_in" type="logic">
+         <obj_property name="ElementShortName">Ack_in</obj_property>
+         <obj_property name="ObjectShortName">Ack_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/TX_RDY" type="logic">
+         <obj_property name="ElementShortName">TX_RDY</obj_property>
+         <obj_property name="ObjectShortName">TX_RDY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/TD" type="logic">
+         <obj_property name="ElementShortName">TD</obj_property>
+         <obj_property name="ObjectShortName">TD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/RD" type="logic">
+         <obj_property name="ElementShortName">RD</obj_property>
+         <obj_property name="ObjectShortName">RD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Data_out" type="array">
+         <obj_property name="ElementShortName">Data_out[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_out[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Data_read" type="logic">
+         <obj_property name="ElementShortName">Data_read</obj_property>
+         <obj_property name="ObjectShortName">Data_read</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Full" type="logic">
+         <obj_property name="ElementShortName">Full</obj_property>
+         <obj_property name="ObjectShortName">Full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Empty" type="logic">
+         <obj_property name="ElementShortName">Empty</obj_property>
+         <obj_property name="ObjectShortName">Empty</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Data_FF" type="array">
+         <obj_property name="ElementShortName">Data_FF[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_FF[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/StartTX" type="logic">
+         <obj_property name="ElementShortName">StartTX</obj_property>
+         <obj_property name="ObjectShortName">StartTX</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/LineRD_in" type="logic">
+         <obj_property name="ElementShortName">LineRD_in</obj_property>
+         <obj_property name="ObjectShortName">LineRD_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Valid_out" type="logic">
+         <obj_property name="ElementShortName">Valid_out</obj_property>
+         <obj_property name="ObjectShortName">Valid_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Code_out" type="logic">
+         <obj_property name="ElementShortName">Code_out</obj_property>
+         <obj_property name="ObjectShortName">Code_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/sinit" type="logic">
+         <obj_property name="ElementShortName">sinit</obj_property>
+         <obj_property name="ObjectShortName">sinit</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Fifo_in" type="array">
+         <obj_property name="ElementShortName">Fifo_in[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Fifo_in[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Fifo_write" type="logic">
+         <obj_property name="ElementShortName">Fifo_write</obj_property>
+         <obj_property name="ObjectShortName">Fifo_write</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/TX_RDY_i" type="logic">
+         <obj_property name="ElementShortName">TX_RDY_i</obj_property>
+         <obj_property name="ObjectShortName">TX_RDY_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Not_Reset" type="logic">
+         <obj_property name="ElementShortName">Not_Reset</obj_property>
+         <obj_property name="ObjectShortName">Not_Reset</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11914">
+   </wvobject>
+   <wvobject fp_name="group11961" type="group">
+      <obj_property name="label">RGB</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/Temp_L1" type="array">
+         <obj_property name="ElementShortName">Temp_L1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Temp_L1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/Temp_H1" type="array">
+         <obj_property name="ElementShortName">Temp_H1[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Temp_H1[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led0_r" type="logic">
+         <obj_property name="ElementShortName">led0_r</obj_property>
+         <obj_property name="ObjectShortName">led0_r</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led0_g" type="logic">
+         <obj_property name="ElementShortName">led0_g</obj_property>
+         <obj_property name="ObjectShortName">led0_g</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led0_b" type="logic">
+         <obj_property name="ElementShortName">led0_b</obj_property>
+         <obj_property name="ObjectShortName">led0_b</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led1_r" type="logic">
+         <obj_property name="ElementShortName">led1_r</obj_property>
+         <obj_property name="ObjectShortName">led1_r</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led1_g" type="logic">
+         <obj_property name="ElementShortName">led1_g</obj_property>
+         <obj_property name="ObjectShortName">led1_g</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/led1_b" type="logic">
+         <obj_property name="ElementShortName">led1_b</obj_property>
+         <obj_property name="ObjectShortName">led1_b</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/counter_100" type="other">
+         <obj_property name="ElementShortName">counter_100</obj_property>
+         <obj_property name="ObjectShortName">counter_100</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/pwm_30" type="logic">
+         <obj_property name="ElementShortName">pwm_30</obj_property>
+         <obj_property name="ObjectShortName">pwm_30</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/pwm_20" type="logic">
+         <obj_property name="ElementShortName">pwm_20</obj_property>
+         <obj_property name="ObjectShortName">pwm_20</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/pwm_10" type="logic">
+         <obj_property name="ElementShortName">pwm_10</obj_property>
+         <obj_property name="ObjectShortName">pwm_10</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/T_val_L" type="array">
+         <obj_property name="ElementShortName">T_val_L[3:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val_L[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/T_val_H" type="array">
+         <obj_property name="ElementShortName">T_val_H[3:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val_H[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/RGB/T_val" type="array">
+         <obj_property name="ElementShortName">T_val[7:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider11962">
+   </wvobject>
+   <wvobject fp_name="group12029" type="group">
+      <obj_property name="label">FAR</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/F_Temp_L" type="array">
+         <obj_property name="ElementShortName">F_Temp_L[6:0]</obj_property>
+         <obj_property name="ObjectShortName">F_Temp_L[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/F_Temp_H" type="array">
+         <obj_property name="ElementShortName">F_Temp_H[6:0]</obj_property>
+         <obj_property name="ObjectShortName">F_Temp_H[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/Temp_L2" type="array">
+         <obj_property name="ElementShortName">Temp_L2[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Temp_L2[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/Temp_H2" type="array">
+         <obj_property name="ElementShortName">Temp_H2[6:0]</obj_property>
+         <obj_property name="ObjectShortName">Temp_H2[6:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/T_val_L" type="array">
+         <obj_property name="ElementShortName">T_val_L[3:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val_L[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/T_val_H" type="array">
+         <obj_property name="ElementShortName">T_val_H[3:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val_H[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/T_val" type="array">
+         <obj_property name="ElementShortName">T_val[7:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/FAR/T_val_F" type="array">
+         <obj_property name="ElementShortName">T_val_F[13:0]</obj_property>
+         <obj_property name="ObjectShortName">T_val_F[13:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider6692">
+   </wvobject>
+   <wvobject fp_name="group6730" type="group">
+      <obj_property name="label">Receiver</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Reset" type="logic">
+         <obj_property name="ElementShortName">Reset</obj_property>
+         <obj_property name="ObjectShortName">Reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/LineRD_in" type="logic">
+         <obj_property name="ElementShortName">LineRD_in</obj_property>
+         <obj_property name="ObjectShortName">LineRD_in</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Valid_out" type="logic">
+         <obj_property name="ElementShortName">Valid_out</obj_property>
+         <obj_property name="ObjectShortName">Valid_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Store_out" type="logic">
+         <obj_property name="ElementShortName">Store_out</obj_property>
+         <obj_property name="ObjectShortName">Store_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Code_out" type="logic">
+         <obj_property name="ElementShortName">Code_out</obj_property>
+         <obj_property name="ObjectShortName">Code_out</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/Data_count" type="array">
+         <obj_property name="ElementShortName">Data_count[3:0]</obj_property>
+         <obj_property name="ObjectShortName">Data_count[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/HalfBitCounter" type="array">
+         <obj_property name="ElementShortName">HalfBitCounter[7:0]</obj_property>
+         <obj_property name="ObjectShortName">HalfBitCounter[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/BitCounter" type="array">
+         <obj_property name="ElementShortName">BitCounter[7:0]</obj_property>
+         <obj_property name="ObjectShortName">BitCounter[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/rstData_count" type="logic">
+         <obj_property name="ElementShortName">rstData_count</obj_property>
+         <obj_property name="ObjectShortName">rstData_count</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/rstHalfBitCounter" type="logic">
+         <obj_property name="ElementShortName">rstHalfBitCounter</obj_property>
+         <obj_property name="ObjectShortName">rstHalfBitCounter</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/rstBitCounter" type="logic">
+         <obj_property name="ElementShortName">rstBitCounter</obj_property>
+         <obj_property name="ObjectShortName">rstBitCounter</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/to_sample" type="logic">
+         <obj_property name="ElementShortName">to_sample</obj_property>
+         <obj_property name="ObjectShortName">to_sample</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/CurrentState" type="other">
+         <obj_property name="ElementShortName">CurrentState</obj_property>
+         <obj_property name="ObjectShortName">CurrentState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/NextState" type="other">
+         <obj_property name="ElementShortName">NextState</obj_property>
+         <obj_property name="ObjectShortName">NextState</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/PulseEndOfCount" type="other">
+         <obj_property name="ElementShortName">PulseEndOfCount</obj_property>
+         <obj_property name="ObjectShortName">PulseEndOfCount</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Receiver/First_bitCount" type="other">
+         <obj_property name="ElementShortName">First_bitCount</obj_property>
+         <obj_property name="ObjectShortName">First_bitCount</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider6731">
+   </wvobject>
+   <wvobject fp_name="group6756" type="group">
+      <obj_property name="label">fifo</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/srst" type="logic">
+         <obj_property name="ElementShortName">srst</obj_property>
+         <obj_property name="ObjectShortName">srst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/din" type="array">
+         <obj_property name="ElementShortName">din[7:0]</obj_property>
+         <obj_property name="ObjectShortName">din[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/wr_en" type="logic">
+         <obj_property name="ElementShortName">wr_en</obj_property>
+         <obj_property name="ObjectShortName">wr_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/rd_en" type="logic">
+         <obj_property name="ElementShortName">rd_en</obj_property>
+         <obj_property name="ObjectShortName">rd_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/dout" type="array">
+         <obj_property name="ElementShortName">dout[7:0]</obj_property>
+         <obj_property name="ObjectShortName">dout[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/full" type="logic">
+         <obj_property name="ElementShortName">full</obj_property>
+         <obj_property name="ObjectShortName">full</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/RS232_PHY/Internal_memory/empty" type="logic">
+         <obj_property name="ElementShortName">empty</obj_property>
+         <obj_property name="ObjectShortName">empty</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider683">
+   </wvobject>
+   <wvobject fp_name="group1034" type="group">
+      <obj_property name="label">Registering_during_INT</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Clk" type="logic">
+         <obj_property name="ElementShortName">Clk</obj_property>
+         <obj_property name="ObjectShortName">Clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/Save" type="logic">
+         <obj_property name="ElementShortName">Save</obj_property>
+         <obj_property name="ObjectShortName">Save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/RETI" type="logic">
+         <obj_property name="ElementShortName">RETI</obj_property>
+         <obj_property name="ObjectShortName">RETI</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/Index_Reg" type="array">
+         <obj_property name="ElementShortName">Index_Reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">Index_Reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/IndexRG_Reg_save" type="array">
+         <obj_property name="ElementShortName">IndexRG_Reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">IndexRG_Reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ" type="logic">
+         <obj_property name="ElementShortName">FlagZ</obj_property>
+         <obj_property name="ObjectShortName">FlagZ</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/FlagZ_save" type="logic">
+         <obj_property name="ElementShortName">FlagZ_save</obj_property>
+         <obj_property name="ObjectShortName">FlagZ_save</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/A" type="array">
+         <obj_property name="ElementShortName">A[7:0]</obj_property>
+         <obj_property name="ObjectShortName">A[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/A_save" type="array">
+         <obj_property name="ElementShortName">A_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">A_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/B" type="array">
+         <obj_property name="ElementShortName">B[7:0]</obj_property>
+         <obj_property name="ObjectShortName">B[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/B_save" type="array">
+         <obj_property name="ElementShortName">B_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">B_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/ACC" type="array">
+         <obj_property name="ElementShortName">ACC[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ACC[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/ALU_PHY/ACC_save" type="array">
+         <obj_property name="ElementShortName">ACC_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">ACC_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg" type="array">
+         <obj_property name="ElementShortName">PC_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/PC_reg_save" type="array">
+         <obj_property name="ElementShortName">PC_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">PC_reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg" type="array">
+         <obj_property name="ElementShortName">INS_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/INS_reg_save" type="array">
+         <obj_property name="ElementShortName">INS_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">INS_reg_save[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/TMP_reg" type="array">
+         <obj_property name="ElementShortName">TMP_reg[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TMP_reg[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_Nexys_PIC/UUT/UUT/CPU_PHY/TMP_reg_save" type="array">
+         <obj_property name="ElementShortName">TMP_reg_save[7:0]</obj_property>
+         <obj_property name="ObjectShortName">TMP_reg_save[7:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
